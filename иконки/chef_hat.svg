@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 100 100"><title>Поварская шапка</title><defs><linearGradient id="ivory" x1="0" y1="0" x2=".65" y2="1"><stop stop-color="#FFFCED"/><stop offset="1" stop-color="#FFE3BA"/></linearGradient><linearGradient id="wood" x1="0" y1="0" x2=".65" y2="1"><stop stop-color="#FFC47A"/><stop offset="1" stop-color="#E58F3A"/></linearGradient><linearGradient id="blue" x1="0" y1="0" x2=".65" y2="1"><stop stop-color="#6ADBFF"/><stop offset="1" stop-color="#189AF5"/></linearGradient><linearGradient id="green" x1="0" y1="0" x2=".65" y2="1"><stop stop-color="#B9EB58"/><stop offset="1" stop-color="#75C532"/></linearGradient><linearGradient id="pink" x1="0" y1="0" x2=".65" y2="1"><stop stop-color="#FF9FCF"/><stop offset="1" stop-color="#F85FA5"/></linearGradient><linearGradient id="purple" x1="0" y1="0" x2=".65" y2="1"><stop stop-color="#C579FA"/><stop offset="1" stop-color="#9950E2"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2=".65" y2="1"><stop stop-color="#FFE86B"/><stop offset="1" stop-color="#FFD023"/></linearGradient><linearGradient id="red" x1="0" y1="0" x2=".65" y2="1"><stop stop-color="#FF8770"/><stop offset="1" stop-color="#FF503E"/></linearGradient></defs>
+<g transform="rotate(-8 50 50)">
+<defs><path id="hat-body" d="M 32 44 L 72 44 L 70 77 C 58 81 45 81 33 77 Z"/><clipPath id="hat-clip"><use href="#hat-body"/></clipPath></defs>
+<use href="#hat-body" fill="url(#ivory)"/>
+<g clip-path="url(#hat-clip)">
+<path fill="#F3CFA7" opacity=".45" d="M 28 72 C 42 76 58 77 75 71 L 75 85 L 28 85 Z"/>
+<path fill="none" stroke="#B77C54" stroke-width="1.6" stroke-linecap="round" d="M 40 56 C 39 60 38.5 64 38.5 67 M 51 59 L 51 69 M 63 57 C 64 60 64.5 64 64.8 67 M 36 72.5 C 46 75 57 75.5 67 73"/>
+</g>
+<use href="#hat-body" fill="none" stroke="#713C25" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path fill="url(#ivory)" stroke="#713C25" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" d="M 32 47 C 26 50 20 46 19 41 C 17 35 21 30 27 29 C 25 23 29 18 34 18 C 38 18 42 20 44 24 C 46 18 51 16 56 18 C 60 19 62 22 63 26 C 68 22 74 24 77 28 C 79 31 79 35 78 38 C 84 39 86 44 83 48 C 81 52 76 53 72 50 C 68 53 63 53 59 49 C 56 55 48 56 43 48 C 40 51 36 50 32 47 Z"/>
+<path fill="none" stroke="#FFFCEB" stroke-width="2.3" stroke-linecap="round" d="M 25 36 Q 24 39 25 41 M 32 23 Q 36 21 39 25 M 49 23 Q 52 20 55 23"/>
+</g></svg>
