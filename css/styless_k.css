@@ -1,0 +1,665 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: Crazy;
+    font-weight: normal;
+    font-style: normal;
+    src:url('../fonts/ZeroCool.otf')
+}
+@font-face {
+    font-family: pm;
+    font-weight: normal;
+    font-style: normal;
+    src:url('../fonts/PPPangramSans-Medium.otf')
+}
+@font-face {
+    font-family: pp;
+    font-weight: normal;
+    font-style: normal;
+    src:url('../fonts/PPPangramSans-CompactRegular.otf')
+}
+@font-face {
+    font-family: netflix;
+    font-weight: normal;
+    font-style: normal;
+    src:url('../fonts/NetflixSans-Md.ttf')
+}
+@font-face {
+    font-family: netflixsans;
+    font-weight: normal;
+    font-style: normal;
+    src:url('../fonts/NetflixSans-Rg.ttf')
+}
+@font-face {
+    font-family: netflixsanslight;
+    font-weight: normal;
+    font-style: normal;
+    src:url('../fonts/NetflixSans-Lt.ttf')
+}
+body{
+    background-color: #F5F7FA ;
+}
+header {
+    background-color: #F5F7FA;
+    border-bottom: 1px solid black;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    
+}
+.logo {
+    width: 5%;
+    height: auto;
+}
+.poisk,
+.izbranoe {
+    width: 10%;
+    height: auto;
+}
+header .nav a {
+    color: black;
+    text-decoration: none;
+}
+header .nav a[aria-current="page"] {
+    color: #178ae8;
+}
+.nav {
+    color: black;
+    font-family: netflix;
+    font-size: 24px;
+}
+.logo {
+  align-self: flex-end;
+  margin-bottom: 8px;
+}
+.logo { width: 150px; height: 89px; object-fit: contain;}
+.icons{
+    display: flex;
+    align-items: center;
+    gap: clamp(80px, 4%, 80px);
+
+}
+.icons > img{
+    width: 35px;
+    height: 33px;
+    object-fit: contain;
+}
+.nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;gap: 8px 24px;
+}
+.hero_katalog{
+    display: flex;
+    align-items: center;
+    background-image: url('../color blocks/curved\ line_y.svg');
+    background-repeat: no-repeat;
+    padding: 0 0 80px;
+    background-size: cover;
+    background-position: center bottom;
+    background-origin: content-box;
+    background-clip: content-box;
+}
+.h_content > .gnomik {
+  width: min(100%, clamp(240px, 34vw, 461px));
+  justify-self: end;
+}
+.h_content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 16px;
+    .block_text > .zagolovok{
+        font-family: Crazy;
+        font-size: 65px;
+    }
+    .block_text > .pod_zagolovok{
+        font-family: pp;
+        font-size: 28px;
+    }
+    .gnomik img{
+display: block;
+width: 100%;
+  max-width: 100%;
+  height: auto;
+  
+    }
+}
+.block_text {
+    padding-top: 64px;
+}
+
+/* Общие границы содержимого: 1360px + боковые поля 24px */
+.container {
+    width: 100%;
+    max-width: 1408px;
+    margin-inline: auto;
+    padding-inline: 24px;
+}
+.buttons_filters{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
+    gap: clamp(12px, 3vw, 52px);
+}
+.buttons_filters > button {
+    height: 74px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 64px;
+    color: white;
+    border: none;
+    font-family: netflix;
+    font-size: 20px;
+}
+.buttons_filters > button {
+    cursor: pointer;
+}
+.buttons_filters > .b_eda{
+    background-color: #FFAA00;
+
+}
+.buttons_filters > .b_tvor {
+    background-color: #E768AD;
+}
+.buttons_filters > .b_sadovod {
+    background-color: #1BA000;
+}
+.buttons_filters > .b_psih {
+    background-color: #178AE8;
+}
+.buttons_filters > .b_music {
+    background-color: #7113B0;
+}
+.buttons_filters > .b_nauka {
+    background-color: #178AE8;
+}
+
+.card {
+  width: 325px;
+  max-width: 100%;
+}
+.card_body {
+  width: calc(100% - 20px);
+  margin-inline: auto;
+  background-color: white;
+  border-radius: 0 0 16px 16px;
+  padding: 12px 16px 20px;
+  flex: 1;              /* белая часть заполняет оставшуюся высоту */
+  min-height: 150px;    /* примерно как у карточки с крокодильчиком, вытягивает пониже( увеличивает высоту(для красоты:)) */
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+}
+.card > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+.card > h3 {
+    font-family: netflix;
+    
+    
+}
+.cards_content{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    font-family: netflixsans;
+    font-size: 20px;
+    gap: 24px;
+    align-content: flex-end;
+}
+.price{
+    font-family: netflix;
+    font-size:24px;
+}
+.blocks {
+    display: flex;
+    flex-wrap: wrap;
+    gap:20px;
+    align-items: stretch;
+    
+}
+.price_strelka {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap:8px
+}
+.card h3 {
+    font-family: netflixsans;
+    font-size: 24px;
+}
+.cartochki {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 325px));
+    gap: 20px;
+    flex: 1 1 min(100%, 260px);
+    min-width: 0;
+}
+
+
+    .katalor {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 20px;
+  padding-top: 88px;
+  padding-bottom: 72px;
+  
+}
+.prav_grid {
+  flex: 0 0 auto;
+  width: min(100%, 325px);
+  min-width: 0;
+}
+.filtr {
+    background-color: #E768AD;
+    width: auto;
+    height: auto;
+    border: none;
+    border-radius: 24px;
+    
+}
+
+.infofilt {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+.filtr p {
+    font-family: netflix;
+    font-size: 24px;
+    padding-bottom: 16px;
+    border-bottom: solid 3px black;
+    width: 225px;
+}
+.arrow {
+    font-family:netflixsans;
+    font-size: 28px;
+}
+.arr {
+    padding-top: 10px;
+    width: 210px;
+    height: auto;
+}
+.button_filter{
+    background-color: #F9E224;
+    border: none;
+    border-radius: 64px;
+    width: 228px;
+    height: 64px;
+    box-shadow: -6px 6px 0 black;
+    font-family: netflix;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+.knopka_filtr {
+    display: grid;
+    grid-template-columns: auto;
+    padding-top: 24px;
+    padding-left: 50px;
+    padding-bottom: 40px;
+    cursor: pointer;
+}
+.format{
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    padding-left: 32px;
+    padding-top: 32px;
+    gap: 32px;
+    cursor: pointer;
+}
+.online, .ofline {
+    background-color: white;
+    font-family: netflixsanslight;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    width: 96px;
+    height: 42px;
+}
+.slider_price {
+    width: 250px;
+    height: auto;
+}
+.slr_b_f {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap:8px
+}
+.slr_b_f img {
+    display: block;
+    width: 24px;
+    height: 24px;
+    object-fit: contain;  
+}
+.infofilt input {   width: 27px;
+    height: 27px;
+    border: 2px solid black;
+    background-color: transparent;
+    appearance: none;
+    border-radius: 4px;
+}
+.infofilt input:checked {
+  background-color: #34C759;
+  background-image: url("elements/galka.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.infofilt label {
+    display: grid;
+    grid-template-columns: 27px  1fr;
+    gap: 24px;
+    font-family: netflixsanslight;
+    font-size: 18px;
+    align-items: center;
+}
+.dlit {
+    padding-top: 32px;
+    padding-left: 32px;
+    display: grid;
+    grid-template-rows: repeat(4 ,1fr);
+    gap:24px
+}
+.slogno {
+    display:grid;
+    padding-top: 32px;
+    padding-left: 32px;
+    grid-template-rows: repeat(4,1fr);
+    gap: 24px;
+}
+.pricee{
+    display: grid;
+    padding-top: 32px;
+    padding-left: 32px;
+    
+    gap: 40px;
+}
+.materials{
+    display: grid;
+    padding-top: 32px;
+    padding-left: 32px;
+    
+    gap: 24px;
+}
+/* выбор карточек*/
+.promo {
+    background-color: #4AB51B;
+}
+.viborka {
+  
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    padding-top: 72px;
+    padding-bottom: 80px;
+    gap:20px;
+}
+.yellow {
+    display: grid;
+    width: 668px;
+    height: auto;
+    background-color: #F9E224;
+    border-radius: 32px;
+}
+.blue {
+    display: grid;
+    width: 668px;
+    height: auto;
+    background-color: #178AE8;
+    border-radius: 32px;
+}
+/*жёлтая кнопочка с сертификатом*/
+.yellow_y {
+background-color: #178AE8;
+color: white;
+  width: 250px;
+  height: 64px;
+  box-shadow: -6px 6px 0 black;
+  border: none;
+  border-radius: 64px;
+  font-family: netflix;
+  font-size: 24px;
+  grid-column: 1/3;
+  justify-self: end;
+  margin-bottom: 32px;
+  margin-right: 54px;
+  align-self: flex-end;
+}
+/* голубая кнопочка с сертификатом*/
+.blue_b{
+    background-color: #F9E224;
+  width: 250px;
+  height: 64px;
+  box-shadow: -6px 6px 0 black;
+  border: none;
+  border-radius: 64px;
+  font-family: netflix;
+  font-size: 24px;
+  grid-column: 1/3;
+  justify-self: end;
+  margin-bottom: 32px;
+  margin-right: 54px;
+  align-self: flex-end;
+}
+.sodergimoe1 .vopros {
+    font-family: Crazy;
+    font-size: 35px;
+    padding-top: 48px;
+    padding-bottom: 24px;
+    padding-left: 40px;
+}
+.sodergimoe2 .vopros2 {
+  font-family: Crazy;
+  font-size: 35px;
+  padding-top: 48px;
+
+padding-bottom: 24px;
+padding-left: 40px;}
+.sodergimoe1 p,.sodergimoe2 p {
+    font-family: netflixsans;
+    font-size: 28px;
+    padding-left: 40px;
+}
+.kartinka1, .kartinka2  {
+    display: grid;
+}
+.kartinka1, .kartinka2 > img {
+    justify-self: end;
+    padding-right: 40px;
+    padding-top: 32px;
+}
+.kartinka1 img {
+    width: 250px;
+    height: auto;
+}
+.button img{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap:8px
+}
+.sodergimoe1{
+    display: grid;
+    grid-template-columns: 55% 45%;
+}
+.sodergimoe2 {
+    display: grid;
+    grid-template-columns: 55% 45%;
+}
+.viborka {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 500px), 1fr));
+}
+
+.viborka > .yellow,
+.viborka > .blue {
+  width: auto;
+  min-width: 0;
+}
+
+.sodergimoe1,
+.sodergimoe2 {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(225px, 45%)), 1fr));
+}
+
+.viborka .kartinka1 {
+  width: 100%;
+  padding-right: min(40px, 10%);
+}
+
+.viborka .kartinka1 img {
+  width: min(100%, 250px);
+  justify-self: end;
+}
+
+.viborka .yellow_y,
+.viborka .blue_b {
+  grid-column: 1 / -1;
+  width: min(250px, 84%);
+  margin-right: min(54px, 8%);
+  height: auto;
+  min-height: 64px;
+  padding: 8px 12px;
+}
+
+/*подвалище*/
+.footer-legal button{
+    font-family: netflixsanslight;
+    font-size: 24px;
+}
+.footer-nav button{
+    font-family: netflixsans;
+    font-size: 24px;
+}
+
+.site-footer {
+  background-color: white;
+  background-image:
+    url("../color blocks/curved line.svg"),
+    linear-gradient(#4AB51B 0 6.25vw, white 6.25vw);
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: 100% auto, 100% 100%;
+}
+.footer-main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+  padding-bottom: 48px;
+  padding-top: clamp(64px, 8%, 152px);
+}
+
+.footer-logo {
+  width: 200px;
+  max-width: 100%;
+  height: auto;
+}
+.footer-nav,
+.footer-legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+}
+.footer-nav {
+  column-gap: 72px;
+}
+.footer-contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-style: normal;
+}
+
+.footer-contacts > a,
+.footer-contacts > button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.footer-contact-icon {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.footer-legal {
+  justify-content: space-between;
+  border-top: 2px solid #178ae8;
+  padding-top: 32px;
+  padding-block: 40px 48px;
+}
+
+.site-footer button {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+}
+.footer-contacts p {
+    font-family: netflixsans;
+    font-size: 20px;
+}
+.footer-contacts button {
+    font-family: netflixsans;
+    font-size: 20px;
+}
+.footer-contacts > a {
+  font-family: netflixsanslight;
+  font-size: 20px;
+}
+/*JAVA*/
+
+
+/* Активный фильтр: белый фон, чёрный текст, обводка цвета категории */
+.buttons_filters > button.is-active {
+    background-color: #fff !important;
+    color: #000 !important;
+    border: 3px solid currentColor;
+    box-shadow: none;
+    outline: none;
+}
+
+/* Цветная обводка каждой категории */
+.buttons_filters > .b_eda.is-active {
+    border-color: #ffaa00;
+}
+
+.buttons_filters > .b_tvor.is-active {
+    border-color: #e768ad;
+}
+
+.buttons_filters > .b_sadovod.is-active {
+    border-color: #1ba000;
+}
+
+.buttons_filters > .b_psih.is-active {
+    border-color: #178ae8;
+}
+
+.buttons_filters > .b_music.is-active {
+    border-color: #7113b0;
+}
+
+.buttons_filters > .b_nauka.is-active {
+    border-color: #178ae8;
+}
+
+/* Скрывает карточки, которые не подходят под фильтр */
+.card[hidden] {
+    display: none !important;
+}

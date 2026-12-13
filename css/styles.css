@@ -1,0 +1,563 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: Crazy;
+    font-weight: normal;
+    font-style: normal;
+    src:url('../fonts/ZeroCool.otf')
+}
+@font-face {
+    font-family: pm;
+    font-weight: normal;
+    font-style: normal;
+    src:url('../fonts/PPPangramSans-Medium.otf')
+}
+@font-face {
+    font-family: pp;
+    font-weight: normal;
+    font-style: normal;
+    src:url('../fonts/PPPangramSans-CompactRegular.otf')
+}
+@font-face {
+    font-family: netflix;
+    font-weight: normal;
+    font-style: normal;
+    src:url('../fonts/NetflixSans-Md.ttf')
+}
+@font-face {
+    font-family: netflixsans;
+    font-weight: normal;
+    font-style: normal;
+    src:url('../fonts/NetflixSans-Rg.ttf')
+}
+@font-face {
+    font-family: netflixsanslight;
+    font-weight: normal;
+    font-style: normal;
+    src:url('../fonts/NetflixSans-Lt.ttf')
+}
+
+body{
+    background-color: #F5F7FA ;
+}
+header {
+    background-color: #F5F7FA;
+    border-bottom: 1px solid black;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+header .nav a {
+    color: black;
+    text-decoration: none;
+}
+
+.nav {
+    color: black;
+    font-family: netflix;
+    font-size: 24px;
+}
+.kat_ssilka {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+.logo {
+  align-self: flex-end;
+  margin-bottom: 8px;
+}
+.logo { width: 150px; height: 89px; object-fit: contain;}
+.icons{
+    display: flex;
+    align-items: center;
+    gap: clamp(80px, 4%, 80px);
+
+}
+.icons > img{
+    width: 35px;
+    height: 33px;
+    object-fit: contain;
+}
+.nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;gap: 8px 24px;
+}
+.podzag_hb{
+    font-family: pp;
+    font-size: 30px;
+}
+
+.hero{
+    display: flex;
+    align-items: center;
+    background-image: url('../color blocks/orange.svg');
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size: 100% auto;
+    padding: 0 0 80px;
+}
+.hero_content{
+    display: flex;
+    padding-top: 112px;
+    flex-direction: column;
+    align-items: flex-start; 
+    flex: 1 1 640px;
+    min-width: 0;
+}
+.hero_content > img,
+.whitecat {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.whitecat {
+  flex: 1 1 640px;
+  min-width: 0;
+}
+.hero_buttons > .button-green {
+background-color: #1BA000;
+  color: white;
+  min-height: 80px;
+  max-width: 303px;
+  box-shadow: -6px 6px 0 black;
+  border: none;
+  border-radius: 64px;
+}
+.hero_buttons > .button-pink {
+background-color: #E768AD;
+  color: white;
+  min-height: 80px;
+  max-width: 303px;
+  box-shadow: -6px 6px 0 black;
+  
+}
+.podzag_hb {
+    margin-top: 48px;
+}
+.hero_buttons >button > img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+
+}
+.hero_buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  width: 100%;
+  margin-top: 154px;
+}
+.hero_buttons > button {
+  width: 303px;
+  max-width: 100%;
+  min-height: 80px;
+  padding: 16px 32px;
+  border: none;
+  border-radius: 64px;
+  box-shadow: -6px 6px 0 black;
+  font-family: netflix;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  gap: 16px;
+}
+.hero_shirina{
+    display: flex;
+    align-items: flex-start;
+    max-width: 1360px;
+    margin-inline: auto;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+.who_buttons{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 64px 48px;
+    width: 100%;
+    max-width: 1000px;
+    margin-top: 64px;
+    align-items: center;
+}
+.who_buttons > button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    width: 280px;
+    max-width: 100%;
+    min-height: 70px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 64px;
+    font-family: netflix;
+    font-size: 16px;
+    cursor: pointer;
+}
+.who_buttons > button > img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+    flex-shrink: 0;
+    order: -1;  
+}
+.who_buttons > .button-pink > img {
+
+    width: 20px;
+    height: 20px;
+}
+/* цвета кнопочек */
+.who_buttons > .button-orange {
+  background-color: #FF9500;
+}
+.who_buttons > .button-green-dark {
+  background-color: #209900;
+  color: white;
+}
+.who_buttons > .button-blue {
+  background-color: #178AE8;
+  color: white;
+}
+.who_buttons > .button-purple {
+  background-color: #850DB5;
+  color: white;
+}
+.who_buttons > .button-yellow {
+  background-color: #FFDA00;
+}
+.who_buttons > .button-pink {
+  background-color: #E768AD;
+  color: white;
+  min-height: 80px;
+  box-shadow: -6px 6px 0 black;
+}
+.who_buttons > .button-pink > img {
+    order:2;
+}
+.who_you{
+    display: flex;
+    align-items: center;
+    background-image: url('../color blocks/green.svg');
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size:100% 100%;
+    padding: 120px 0 160px;
+    
+}
+.text_who{
+    font-family: Crazy;
+    font-size: 45px;
+}
+.who_content > h2 + p {
+    font-family: pp;
+    font-size: 25px;
+}
+.who_buttons {
+    font-family: netflix;
+}
+.popular_name{
+    font-family: Crazy;
+    font-size: 45px ;
+    color: white;
+    margin-bottom: 28px;
+}
+.price_strelka {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap:8px
+}
+.price_strelka > img {
+    display:block;
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+#popular_course{
+    background-color: #3AA6FF;
+    width: 100%;
+    padding: 150px 0 200px;
+    
+}
+#popular_course{
+    display: flex;
+    flex-direction: column;
+
+}
+.text_about {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 48px;
+}
+.zagol{
+    flex: 1 1 400px;
+    min-width: 0;
+    gap: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+
+}
+.bigcat{
+    margin-bottom: -40px;
+    flex: 1 1 500px;
+    min-width: 0;
+    display: flex;
+    justify-content: flex-end;
+}
+.bigcat > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.zagol > h2 {
+    font-family: Crazy;
+    font-size: 45px;
+}
+.zagol >h2 + p {
+    font-family: pp;
+    font-size: 28px;
+}
+.zagol > .button-blue {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+
+  width: 320px;
+  max-width: 100%;
+  min-height: 88px;
+  padding: 16px 24px;
+
+  border: 0;
+  border-radius: 999px;
+  background-color: #178AE8;
+  color: white;
+  box-shadow: -8px 8px 0 black;
+
+  font-family: netflix;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.zagol > .button-blue > img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  flex-shrink: 0;
+  
+}
+/* популярные курсы*/
+.card {
+  width: 325px;
+  max-width: 100%;
+}
+.card_body {
+  width: calc(100% - 20px);
+  margin-inline: auto;
+  background-color: white;
+  border-radius: 0 0 16px 16px;
+  padding: 12px 16px 20px;
+  flex: 1;              /* белая часть заполняет оставшуюся высоту */
+  min-height: 150px;    /* примерно как у карточки с крокодильчиком, вытягивает пониже( увеличивает высоту(для красоты:)) */
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+}
+.card > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+.card > h3 {
+    font-family: netflix;
+    
+    
+}
+.cards_content{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    font-family: netflixsans;
+    font-size: 20px;
+    gap: 24px;
+    align-content: flex-end;
+}
+.price{
+    font-family: netflix;
+    font-size:24px;
+}
+.blocks {
+    display: flex;
+    flex-wrap: wrap;
+    gap:20px;
+    align-items: stretch;
+    
+}
+.card h3 {
+    font-family: netflixsans;
+    font-size: 24px;
+}
+#about_block {
+    display: flex;
+    background-image: url('../color blocks/pink.svg');
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: cover;
+    padding: 64px 0 80px;
+    margin-top: -80px;
+    
+}
+/* реультаты наших красавчиков!*/
+#result {
+    background-color: #FFDA00;
+    width: 100%; padding: 64px 0 60px;
+}
+.result_content > h2 {
+  font-family: Crazy;
+  font-size: 45px;
+  margin-bottom: 48px;
+}
+.photo{ width: 324px;max-width: 100%;}
+.photos_card{
+    display: flex;
+    flex-direction: row;
+    font-size: 24px;
+    flex-wrap: wrap;
+    font-family: netflixsans;
+    gap: 20px  ;
+}
+.photos_card img{
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+}
+.result_content > h2 { font-family: Crazy; font-size: 45px;}
+
+/* Общие границы содержимого: 1360px + боковые поля 24px */
+.container {
+    width: 100%;
+    max-width: 1408px;
+    margin-inline: auto;
+    padding-inline: 24px;
+}
+/* подвалище*/
+.footer-legal button{
+    font-family: netflixsanslight;
+    font-size: 24px;
+}
+.footer-nav button{
+    font-family: netflixsans;
+    font-size: 24px;
+}
+
+.site-footer {
+  background-color: white;
+  background-image:
+    url("../color blocks/curved line.svg"),
+    linear-gradient(#ffda00 0 6.25vw, white 6.25vw);
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: 100% auto, 100% 100%;
+}
+.footer-main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+  padding-bottom: 48px;
+  padding-top: clamp(64px, 8%, 152px);
+}
+
+.footer-logo {
+  width: 200px;
+  max-width: 100%;
+  height: auto;
+}
+.footer-nav,
+.footer-legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+}
+.footer-nav {
+  column-gap: 72px;
+}
+.footer-contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-style: normal;
+}
+
+.footer-contacts > a,
+.footer-contacts > button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.footer-contact-icon {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.footer-legal {
+  justify-content: space-between;
+  border-top: 2px solid #178ae8;
+  padding-top: 32px;
+  padding-block: 40px 48px;
+}
+
+.site-footer button {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+}
+.footer-contacts p {
+    font-family: netflixsans;
+    font-size: 20px;
+}
+.footer-contacts button {
+    font-family: netflixsans;
+    font-size: 20px;
+}
+.footer-contacts > a {
+  font-family: netflixsanslight;
+  font-size: 20px;
+}
+/* валидация*/
+
+.logo {
+    width: 150px;
+    height: 89px;
+    object-fit: contain;
+}
+.poisk,
+.izbranoe,
+.shapka,
+.strelka,
+.smile,
+.note1,
+.spiral {
+    width: 10%;
+    height: auto;
+}
